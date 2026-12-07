@@ -14,9 +14,9 @@ run_wasi() {
 			"${wsm}"
 }
 
-le2be2le(){
-  run_wasi $1 |
-    run_wasi $1
+le2be2le() {
+	run_wasi $1 |
+		run_wasi $1
 }
 
 echo le2be
