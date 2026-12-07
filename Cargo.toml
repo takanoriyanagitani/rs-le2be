@@ -3,7 +3,14 @@ name = "rs-le2be"
 version = "0.1.0"
 edition = "2024"
 
+description = "Little-endian to big-endian byte conversion"
+license = "Apache-2.0"
+repository = "https://github.com/takanoriyanagitani/rs-le2be"
+documentation = "https://docs.rs/rs-le2be/latest"
+keywords = ["endian", "little-endian", "big-endian", "convert", "swap"]
+
 exclude = [
+  "le2be.wasm",
 ]
 
 [lints.rust]
